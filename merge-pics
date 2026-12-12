@@ -2,11 +2,14 @@
 #
 # merge-pics - merge images into one picture (ImageMagick wrapper).
 #
-# Images are placed row by row into a COLS x ROWS grid. Every column is as wide
-# as its widest image and every image in it is scaled to that width. Every row
-# is as tall as its tallest image, and shorter images leave transparent space
-# below them. A single row is the special case: every image is scaled to the
-# same height, so nothing is left over.
+# Images are placed row by row into a COLS x ROWS grid.
+# Every column is as wide as its widest image
+# and every image in it is scaled to that width.
+# Every row is as tall as its tallest image,
+# and shorter images leave transparent space below them.
+# A single row is the special case:
+# every image is scaled to the same height,
+# so nothing is left over.
 
 use strict;
 use warnings;
