@@ -1,4 +1,4 @@
-# MergePics.sh
+# merge-pics
 Merge seqentually named (1.png 2.png) images in $PWD to a single image horizontally or vertically while sesizing to fill empty space and avoid "borders".
 
 # Example
@@ -14,7 +14,7 @@ b.png (256x256):
 
 ![](example/b.png)
 
-	$ MergePics.sh -p
+	$ merge-pics -H
 
 output:
 ![](example/hFS9IIslYX.png)
